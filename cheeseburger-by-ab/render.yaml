@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: cheeseburger-by-ab
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
